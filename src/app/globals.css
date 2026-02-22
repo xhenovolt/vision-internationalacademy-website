@@ -1,26 +1,157 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: 0 0% 100%;
+  --foreground: 0 0% 3.9%;
+  --card: 0 0% 100%;
+  --card-foreground: 0 0% 3.9%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 0 0% 3.9%;
+  --primary: 219 100% 22%;
+  --primary-foreground: 0 0% 98%;
+  --secondary: 219 70% 35%;
+  --secondary-foreground: 0 0% 98%;
+  --muted: 219 15% 85%;
+  --muted-foreground: 219 20% 40%;
+  --accent: 15 85% 60%;
+  --accent-foreground: 0 0% 98%;
+  --destructive: 0 84.2% 60.2%;
+  --destructive-foreground: 0 0% 98%;
+  --border: 219 15% 88%;
+  --input: 219 15% 92%;
+  --ring: 219 100% 28%;
+  --radius: 0.5rem;
+}
+
+.dark {
+  --background: 219 20% 12%;
+  --foreground: 0 0% 98%;
+  --card: 219 25% 16%;
+  --card-foreground: 0 0% 98%;
+  --popover: 219 20% 12%;
+  --popover-foreground: 0 0% 98%;
+  --primary: 219 100% 35%;
+  --primary-foreground: 0 0% 98%;
+  --secondary: 219 70% 45%;
+  --secondary-foreground: 0 0% 98%;
+  --muted: 219 20% 30%;
+  --muted-foreground: 219 15% 72%;
+  --accent: 15 85% 60%;
+  --accent-foreground: 0 0% 98%;
+  --destructive: 0 62.8% 30.6%;
+  --destructive-foreground: 0 0% 98%;
+  --border: 219 20% 25%;
+  --input: 219 20% 28%;
+  --ring: 219 100% 45%;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  /* Vision International Primary Palette (Blues) */
+  --color-vision-950: #03045e;
+  --color-vision-900: #0b2e9c;
+  --color-vision-800: #023e8a;
+  --color-vision-700: #0266c6;
+  --color-vision-600: #0077b6;
+  --color-vision-500: #0096c7;
+  --color-vision-400: #00b4d8;
+  --color-vision-300: #48cae4;
+  --color-vision-200: #90e0ef;
+  --color-vision-100: #ade8f4;
+  --color-vision-50: #caf0f8;
+  
+  /* Secondary Structural Palette (Dark Blues/Grays) */
+  --color-secondary-900: #001233;
+  --color-secondary-800: #001845;
+  --color-secondary-700: #002855;
+  --color-secondary-600: #0353a4;
+  --color-secondary-500: #0466c8;
+  --color-secondary-400: #33415c;
+  --color-secondary-300: #5c677d;
+  --color-secondary-200: #7d8597;
+  --color-secondary-100: #979dac;
+  
+  /* Accent Colors (Orange & Teal) */
+  --color-accent-primary: #0085ca;
+  --color-accent-warning: #ff7a2d;
+  --color-accent-danger: #fe5000;
+  --color-accent-deep: #002e46;
+  --color-accent-white: #ffffff;
+  
+  /* Shadcn/UI variables */
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+  --color-card: hsl(var(--card));
+  --color-card-foreground: hsl(var(--card-foreground));
+  --color-popover: hsl(var(--popover));
+  --color-popover-foreground: hsl(var(--popover-foreground));
+  --color-primary: hsl(var(--primary));
+  --color-primary-foreground: hsl(var(--primary-foreground));
+  --color-secondary: hsl(var(--secondary));
+  --color-secondary-foreground: hsl(var(--secondary-foreground));
+  --color-muted: hsl(var(--muted));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+  --color-accent: hsl(var(--accent));
+  --color-accent-foreground: hsl(var(--accent-foreground));
+  --color-destructive: hsl(var(--destructive));
+  --color-destructive-foreground: hsl(var(--destructive-foreground));
+  --color-border: hsl(var(--border));
+  --color-input: hsl(var(--input));
+  --color-ring: hsl(var(--ring));
+  
+  /* Fonts */
+  --font-sans: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  @apply border-border;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  @apply bg-background text-foreground;
+  font-feature-settings: "rlig" 1, "calt" 1;
+}
+
+/* Custom gradient backgrounds - Vision International Themed */
+.bg-vision-gradient {
+  @apply bg-gradient-to-br from-vision-50 via-vision-100 to-vision-200;
+}
+
+.dark .bg-vision-gradient {
+  @apply bg-gradient-to-br from-vision-950 via-vision-900 to-secondary-900;
+}
+
+.bg-hero-gradient {
+  @apply bg-gradient-to-r from-vision-700 via-vision-600 to-accent-primary;
+}
+
+.dark .bg-hero-gradient {
+  @apply bg-gradient-to-r from-vision-950 via-vision-800 to-vision-600;
+}
+
+.bg-accent-gradient {
+  @apply bg-gradient-to-r from-accent-warning to-accent-danger;
+}
+
+/* Button gradients */
+.btn-primary-gradient {
+  @apply bg-gradient-to-r from-vision-600 to-vision-700 hover:from-vision-700 hover:to-vision-800;
+}
+
+.btn-accent-gradient {
+  @apply bg-gradient-to-r from-accent-warning to-accent-danger hover:from-accent-danger hover:to-accent-warning;
+}
+
+/* Card shadows and depth */
+.card-elevated {
+  @apply shadow-lg shadow-vision-900/10 dark:shadow-black/30;
+}
+
+.card-subtle {
+  @apply shadow-sm shadow-vision-900/5 dark:shadow-black/20;
+}
+
+/* Smooth transitions */
+* {
+  @apply transition-colors duration-200;
 }

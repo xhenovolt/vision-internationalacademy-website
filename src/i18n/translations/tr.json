@@ -1,0 +1,49 @@
+{
+  "nav": {
+    "home": "Ana Sayfa",
+    "about": "Hakkımızda",
+    "programs": "Programlar",
+    "events": "Etkinlikler",
+    "media": "Medya",
+    "donate": "Bağış Yap",
+    "contact": "İletişim"
+  },
+  "hero": {
+    "badge": "Uganda Genelinde Huffaadh'ı Güçlendirme",
+    "title": "Kalpleri Birleştirmek, Bilgiyi Korumak",
+    "description": "Uganda'nın önde gelen Huffaadh topluluğuna katılın. Özel programlara erişin, hafız arkadaşlarınızla bağlantı kurun ve paylaşılan bilgi ve ruhani gelişim yoluyla birlikte büyüyün.",
+    "cta_programs": "Programları Keşfet",
+    "cta_learn": "Daha Fazla Bilgi"
+  },
+  "features": {
+    "title": "Neden Huffaadh Connect Uganda'ya Katılmalısınız?",
+    "subtitle": "Büyüyen topluluğumuzun bir parçası olmanın faydalarını keşfedin",
+    "community": {
+      "title": "Canlı Topluluk",
+      "description": "Uganda genelindeki hafız arkadaşlarınızla bağlantı kurun ve kalıcı ilişkiler kurun"
+    },
+    "programs": {
+      "title": "İlgi Çekici Programlar",
+      "description": "Kur'an revizyonuna, beceri eğitimlerine ve özel atölyelere katılın"
+    },
+    "impact": {
+      "title": "Etki Yaratın",
+      "description": "Ülke çapında Huffaadh'ı güçlendirmeye destek olun ve katkıda bulunun"
+    }
+  },
+  "stats": {
+    "huffaadh": "Kayıtlı Huffaadh",
+    "programs": "Tamamlanan Programlar",
+    "districts": "Kapsanan İlçeler",
+    "events": "Düzenlenen Etkinlikler"
+  },
+  "cta": {
+    "title": "Topluluğumuza Katılmaya Hazır mısınız?",
+    "subtitle": "Bugün Uganda'nın en büyük Huffaadh ağının bir parçası olun",
+    "get_started": "Başlayın",
+    "support": "Bize Destek Olun"
+  },
+  "footer": {
+    "copyright": "© 2025 Huffaadh Connect Uganda. Tüm hakları saklıdır."
+  }
+}

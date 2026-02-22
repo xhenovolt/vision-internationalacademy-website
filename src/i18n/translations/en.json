@@ -1,0 +1,49 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "programs": "Programs",
+    "events": "Events",
+    "media": "Media",
+    "donate": "Donate",
+    "contact": "Contact"
+  },
+  "hero": {
+    "badge": "Empowering Huffaadh Across Uganda",
+    "title": "Connecting Hearts, Preserving Knowledge",
+    "description": "Join Uganda's premier community of Huffaadh. Access exclusive programs, connect with fellow memorizers, and grow together through shared knowledge and spiritual development.",
+    "cta_programs": "Explore Programs",
+    "cta_learn": "Learn More"
+  },
+  "features": {
+    "title": "Why Join Huffaadh Connect Uganda?",
+    "subtitle": "Discover the benefits of being part of our growing community",
+    "community": {
+      "title": "Vibrant Community",
+      "description": "Connect with fellow Huffaadh across Uganda and build lasting relationships"
+    },
+    "programs": {
+      "title": "Engaging Programs",
+      "description": "Participate in Qur'an revision, skills training, and exclusive workshops"
+    },
+    "impact": {
+      "title": "Make an Impact",
+      "description": "Support and contribute to empowering Huffaadh nationwide"
+    }
+  },
+  "stats": {
+    "huffaadh": "Registered Huffaadh",
+    "programs": "Programs Completed",
+    "districts": "Districts Covered",
+    "events": "Events Hosted"
+  },
+  "cta": {
+    "title": "Ready to Join Our Community?",
+    "subtitle": "Become part of Uganda's largest Huffaadh network today",
+    "get_started": "Get Started",
+    "support": "Support Us"
+  },
+  "footer": {
+    "copyright": "© 2025 Huffaadh Connect Uganda. All rights reserved."
+  }
+}
